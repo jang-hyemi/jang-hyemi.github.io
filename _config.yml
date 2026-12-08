@@ -59,7 +59,7 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: top-middle
-        title: 2026 졸업작품 프로젝트 :English script practice robot project
+        title: 2026 졸업작품 프로젝트 : English script practice robot project
         link: github.com/Triplelingo/ScriptRobotProject
         # link_text: Project Website
         additional_links:
