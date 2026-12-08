@@ -104,8 +104,11 @@ content:
     layout: text
     content: | # this will include new lines to allow paragraphs
       자격
-      - SqlD ( 취득일 26.06 )
-
+      - AWS Certified Cloud Practitioner ( 취득일 26.12 )
+    layout: text
+    content: | # this will include new lines to allow paragraphs
+      수상
+      - 2026학년도 캡스톤디자인 스마트 SW 개발 경진대회 ( 최우수상 ) 
 
 # Footer
 footer_show_references: true
