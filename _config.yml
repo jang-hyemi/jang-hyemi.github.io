@@ -35,19 +35,20 @@ about_content: | # this will include new lines to allow paragraphs
   I am most skilled in: bridging hardware and software through <mark>Embedded Systems</mark> with precise spatial control and meticulous, culturally-aware communication."
 
 content:
-  - title: 포트폴리오 # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: 포트폴리오
+    layout: list
     content:
       - layout: top-middle
-        title: 2026 졸업작품 프로젝트 : English script practice robot project
+        # 수정 1: 값 전체를 큰따옴표(")로 감쌈
+        title: "2026 졸업작품 프로젝트 : English script practice robot project"
         link: github.com/Triplelingo/ScriptRobotProject
         additional_links:
           - title: jang-hyemi/modern-resume-theme
             icon: fab fa-github
             url: github.com/Triplelingo/ScriptRobotProject
-        quote: >
-          <br><br><br>key word : Emotional NLP, Raspberry Pi Robotics, Human-Robot Interaction(HRI), Speech Assessment
-        description: | # this will include new lines to allow paragraphs
+        # 수정 2: quote 역시 안전하게 큰따옴표로 감싸거나 콜론 앞뒤 공백 제거
+        quote: "<br><br><br>key word : Emotional NLP, Raspberry Pi Robotics, Human-Robot Interaction(HRI), Speech Assessment"
+        description: |
           사용자가 웹에 영어 대본을 업로드하면 시스템이 자동으로 등장인물과 감정을 분류하고,
           머리 형태의 라즈베리파이 로봇이 LCD 입 모양과 고갯짓으로 상대방 역할을 수행하여
           사용자가 실제 대화하듯 영어 대본을 연습할 수 있는 시스템.
